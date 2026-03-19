@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chow Express Nigeria | Best Food Vendor in Lagos</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f5f1ea;color:#111;scroll-behavior:smooth}
+header{position:fixed;width:100%;top:0;left:0;background:#000;color:#fff;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;z-index:1000}
+header h2{font-size:20px}
+header a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+.order-link{background:#25D366;padding:8px 18px;border-radius:30px;font-weight:600;transition:0.3s}
+.order-link i{margin-right:6px}
+.order-link:hover{background:#1ebe5d}
+.hero{height:100vh;background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;color:#fff}
+.hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.7)}
+.hero-content{position:relative;max-width:800px;padding:20px;animation:fadeUp 1.2s ease}
+.hero h1{font-size:48px;margin-bottom:20px}
+.hero p{margin-bottom:30px}
+.btn{padding:14px 28px;border:none;border-radius:40px;cursor:pointer;font-weight:600;margin:5px;transition:0.3s}
+.btn-primary{background:#e63946;color:#fff}
+.btn-primary:hover{background:#c81d25}
+.btn-outline{background:#fff;color:#000}
+section{padding:100px 40px}
+.container{max-width:1200px;margin:auto}
+.section-title{text-align:center;margin-bottom:60px;font-size:32px}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:0.3s}
+.card:hover{transform:translateY(-10px)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:20px}
+.card-content h3{margin-bottom:10px}
+.price{font-weight:700;margin-top:10px}
+.testimonials{background:#fff}
+.review-card{background:#fff;padding:25px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:0.3s;text-align:left}
+.review-card:hover{transform:translateY(-8px)}
+.stars{color:#f4b400;margin-bottom:15px}
+.review{background:#f9f9f9;padding:20px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.05)}
+.contact{background:#000;color:#fff;text-align:center}
+.contact p{margin:10px 0}
+footer{background:#111;color:#fff;text-align:center;padding:30px}
+.social-icons{margin-top:15px}
+.social-icons a{color:#fff;margin:0 10px;font-size:20px;transition:0.3s}
+.social-icons a:hover{color:#e63946}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){
+.hero h1{font-size:32px}
+header{padding:15px 20px}
+}
+</style>
+</head>
+<body>
+<header>
+<h2>Chow Express</h2>
+<nav>
+<a href="#menu">Menu</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+<a href="https://wa.me/2349119509083?text=Hello%20Chow%20Express,%20I%20would%20like%20to%20place%20an%20order." target="_blank" class="order-link">
+<i class="fab fa-whatsapp"></i> Order Now
+</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>BEST FOOD VENDOR IN LAGOS</h1>
+<p>Rich & tasty meals delivered to your doorstep. Preorder only (6–24hrs).</p>
+<!-- <button class="btn btn-primary" onclick="orderNow()">Order Now</button> -->
+<button class="btn btn-outline" onclick="scrollToMenu()">View Menu</button>
+</div>
+</section>
+
+<section id="menu">
+<div class="container">
+<h2 class="section-title">Popular Dishes</h2>
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+<div class="card-content">
+<h3>Chef Special Fried Rice</h3>
+<p>Premium fried rice prepared with signature spices.</p>
+<div class="price">₦6,500</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<div class="card-content">
+<h3>Mixed Meat Fried Rice</h3>
+<p>Chicken & beef combo bowl packed with flavor.</p>
+<div class="price">₦5,500</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19">
+<div class="card-content">
+<h3>Shrimp Special Rice</h3>
+<p>Fresh shrimp rice bowl made on preorder.</p>
+<div class="price">₦6,500</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<div class="card-content">
+<h3>Jollof Rice & Chicken</h3>
+<p>Classic Nigerian party jollof served with grilled chicken.</p>
+<div class="price">₦5,000</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1">
+<div class="card-content">
+<h3>Native Ofada Rice</h3>
+<p>Authentic ofada rice served with rich ayamase sauce.</p>
+<div class="price">₦6,000</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525755662778-989d0524087e">
+<div class="card-content">
+<h3>Chicken Alfredo Pasta</h3>
+<p>Creamy pasta with grilled chicken and special seasoning.</p>
+<div class="price">₦7,000</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603079841486-81a6b33f0f8b">
+<div class="card-content">
+<h3>Seafood Coconut Rice</h3>
+<p>Flavorful coconut rice cooked with fresh seafood mix.</p>
+<div class="price">₦7,500</div>
+<button class="btn btn-primary" onclick="orderNow()">Add to Order</button>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="reviews" class="testimonials">
+<div class="container">
+<h2 class="section-title">Customer Reviews (4.8⭐)</h2>
+<div class="menu-grid">
+
+<div class="review-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p>"Absolutely delicious and delivered on time!"</p>
+<strong>– Lagos Customer</strong>
+</div>
+
+<div class="review-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p>"Best food vendor in Lagos without doubt."</p>
+<strong>– Happy Client</strong>
+</div>
+
+<div class="review-card">
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p>"Very tasty meals and great customer service."</p>
+<strong>– Verified Buyer</strong>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title">Order & Contact</h2>
+<p>📍 No 9 Church Street, Treasure Estate Sangotedo, Lagos</p>
+<p>📞 0911 950 9083</p>
+<p>⏰ Open · Closes 7PM</p>
+<button class="btn btn-primary" onclick="orderNow()">Order via WhatsApp</button>
+</section>
+
+<footer>
+<p>© 2026 Chow Express Nigeria. All Rights Reserved.</p>
+<div class="social-icons">
+<a href="https://www.instagram.com/chow_express_lagos_/" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/ChowExpress" target="_blank"><i class="fab fa-facebook-f"></i></a>
+</div>
+</footer>
+
+<script>
+function orderNow(){
+  const phone = "2349119509083";
+  const message = "Hello Chow Express, I would like to place an order.";
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+}
+function scrollToMenu(){
+  document.getElementById('menu').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
